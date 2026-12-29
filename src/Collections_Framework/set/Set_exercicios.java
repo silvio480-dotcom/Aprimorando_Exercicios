@@ -1,5 +1,6 @@
 package Collections_Framework.set;
 
+<<<<<<< HEAD
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Set;
@@ -28,4 +29,7 @@ public class Set_exercicios {
 
 
     }
+=======
+public class Set_exercicios {
+>>>>>>> fbad9960c44647e5664756124d9d961dae87d437
 }

@@ -1,5 +1,6 @@
 package Collections_Framework.Queue;
 
+<<<<<<< HEAD
 import java.util.LinkedList;
 import java.util.Queue;
 
@@ -39,4 +40,7 @@ public class Queue_exercicios {
 
 
     }
+=======
+public class Queue_exercicios {
+>>>>>>> fbad9960c44647e5664756124d9d961dae87d437
 }
