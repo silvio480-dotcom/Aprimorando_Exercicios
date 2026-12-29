@@ -14,6 +14,8 @@ public class list {
 
         System.out.println(clientes.indexOf("Jose"));
 
+        // List - permite elementos duplicados e mantém a ordem
+
         //clientes.toString() -> Mostra tudo que tem dentro da lista .
         //clientes.get(0) -> Mostra o valor que esta no indice 0 "Aline".
         //clientes.isEmpty() -> Valor logico verdadeiro ou falso , Testa se esta vazio , se estiver vazio verdadeiro , se não falso .
